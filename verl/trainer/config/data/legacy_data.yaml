@@ -44,6 +44,17 @@ train_batch_size: 1024
 # Batch size used during validation. Can be null.
 val_batch_size: null
 
+# Whether to balance binary ground-truth labels per batch.
+balance_binary_labels: False
+
+# Labels considered positive when balancing binary ground-truth labels.
+balance_binary_positive_labels:
+- "yes"
+
+# Labels considered negative when balancing binary ground-truth labels.
+balance_binary_negative_labels:
+- "no"
+
 # use tool config to calculate true prompt length
 tool_config_path: ${oc.select:actor_rollout_ref.rollout.multi_turn.tool_config_path, null}
 
